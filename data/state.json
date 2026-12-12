@@ -244,6 +244,10 @@
     [
       "2025-12-10",
       "2026-12-09"
+    ],
+    [
+      "2025-12-11",
+      "2026-12-10"
     ]
   ],
   "cashflows": {
@@ -264,6 +268,12 @@
       "date": "2026-01-09",
       "kind": "Withholding Tax",
       "symbol": "TSM"
+    },
+    "05000857daa49a313c25": {
+      "amount_base": -0.22,
+      "date": "2026-12-10",
+      "kind": "Withholding Tax",
+      "symbol": "CVX"
     },
     "083a1c76e6aef8e3926f": {
       "amount_base": 0.03,
@@ -991,6 +1001,12 @@
       "kind": "Dividends",
       "symbol": "AAPL"
     },
+    "a16fd52d56ab2e4a4acf": {
+      "amount_base": 1.48,
+      "date": "2026-12-10",
+      "kind": "Dividends",
+      "symbol": "CVX"
+    },
     "a2a125d6c90f8cc6e061": {
       "amount_base": -0.04,
       "date": "2026-06-15",
@@ -1290,6 +1306,12 @@
       "date": "2026-03-13",
       "kind": "Payment In Lieu Of Dividends",
       "symbol": "IBKR"
+    },
+    "f385e97c27ac0e85fe1c": {
+      "amount_base": 0.02,
+      "date": "2026-12-10",
+      "kind": "Dividends",
+      "symbol": "MSFT"
     },
     "f38c02ce3da0b2f5067b": {
       "amount_base": -0.11,
@@ -2013,7 +2035,8 @@
     "2026-12-07": 0.92039,
     "2026-12-08": 0.922,
     "2026-12-09": 0.91912,
-    "2026-12-10": 0.92123
+    "2026-12-10": 0.92123,
+    "2026-12-11": 0.92421
   },
   "holdings": {
     "2024-11-08": [
@@ -18809,10 +18832,22 @@
         "symbol": "VOO",
         "value_base": 1987.18
       }
+    ],
+    "2026-12-10": [
+      {
+        "asset_class": "STK",
+        "cost_base": 1968.259247,
+        "currency": "USD",
+        "name": "VANGUARD S&P 500 ETF",
+        "pnl_base": -38.809247,
+        "quantity": 2.9834,
+        "symbol": "VOO",
+        "value_base": 1929.45
+      }
     ]
   },
   "inception_date": "2024-11-04",
-  "last_import": "2026-12-11T00:22:20+00:00",
+  "last_import": "2026-12-12T00:37:55+00:00",
   "nav": {
     "2024-11-01": {
       "cash_base": 0,
@@ -21241,6 +21276,10 @@
     "2026-12-09": {
       "cash_base": 1.013920712,
       "total_base": 1989.473920712
+    },
+    "2026-12-10": {
+      "cash_base": 2.293920712,
+      "total_base": 1931.743920712
     }
   },
   "schema": 2
