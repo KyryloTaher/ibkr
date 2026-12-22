@@ -268,6 +268,10 @@
     [
       "2025-12-19",
       "2026-12-18"
+    ],
+    [
+      "2025-12-22",
+      "2026-12-21"
     ]
   ],
   "cashflows": {
@@ -18980,10 +18984,32 @@
         "symbol": "CVX",
         "value_base": 1.26
       }
+    ],
+    "2026-12-21": [
+      {
+        "asset_class": "STK",
+        "cost_base": 1968.259247,
+        "currency": "USD",
+        "name": "VANGUARD S&P 500 ETF",
+        "pnl_base": 38.080753,
+        "quantity": 2.9834,
+        "symbol": "VOO",
+        "value_base": 2006.34
+      },
+      {
+        "asset_class": "STK",
+        "cost_base": 1.258929,
+        "currency": "USD",
+        "name": "CHEVRON CORP",
+        "pnl_base": 0.031071,
+        "quantity": 0.0063,
+        "symbol": "CVX",
+        "value_base": 1.29
+      }
     ]
   },
   "inception_date": "2024-11-04",
-  "last_import": "2026-12-21T16:57:48+00:00",
+  "last_import": "2026-12-22T15:06:31+00:00",
   "nav": {
     "2024-11-01": {
       "cash_base": 0,
@@ -21444,6 +21470,14 @@
     "2026-12-18": {
       "cash_base": 1.03499184,
       "total_base": 2003.26499184
+    },
+    "2026-12-20": {
+      "cash_base": 1.03499184,
+      "total_base": 2003.26499184
+    },
+    "2026-12-21": {
+      "cash_base": 1.03499184,
+      "total_base": 2013.84499184
     }
   },
   "schema": 2
